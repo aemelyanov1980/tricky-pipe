@@ -105,6 +105,7 @@ footer a:hover{color:var(--white);}
 .note{color:var(--cast);font-size:.95rem;margin-left:12px;}
 .desc a{color:var(--silver);font-weight:600;text-decoration:none;}
 .desc a:hover{color:var(--white);}
+.desc h2,.desc h3{margin-left:12px;}
 
 /* ---------- 11. Карусель товара ---------- */
 .car-stage{position:relative;display:inline-block;max-width:100%;}
