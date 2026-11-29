@@ -99,15 +99,13 @@ footer a:hover{color:var(--white);}
 .copy{font-size:.8rem;color:var(--cast);}
 
 /* ---------- 10. Длинное описание товара (статья) ---------- */
-.desc h2{color:var(--white);font-size:1.2rem;margin:26px 0 8px;}
-.desc h3{color:var(--white);font-size:1.05rem;margin:20px 0 6px;}
+.desc h2{color:var(--white);font-size:1.2rem;margin:26px 0 8px;text-align:center;}
+.desc h3{color:var(--white);font-size:1.05rem;margin:20px 0 6px;margin-left:12px;}
 .desc ul,.desc ol{margin:8px 0 8px 22px;}
 .desc li{margin:4px 0;}
 .note{color:var(--cast);font-size:.95rem;margin-left:12px;}
 .desc a{color:var(--silver);font-weight:600;text-decoration:none;}
 .desc a:hover{color:var(--white);}
-.desc h2,.desc h3{margin-left:12px;}
-.desc h2{text-align:center;margin-left:0;}
 
 
 /* ---------- 11. Карусель товара ---------- */
