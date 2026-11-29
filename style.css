@@ -102,3 +102,5 @@ footer a:hover{color:var(--white);}
 .desc ul,.desc ol{margin:8px 0 8px 22px;}
 .desc li{margin:4px 0;}
 .note{color:var(--cast);font-size:.95rem;margin-left:12px;}
+.desc a{color:var(--silver);font-weight:600;text-decoration:none;}
+.desc a:hover{color:var(--white);}
