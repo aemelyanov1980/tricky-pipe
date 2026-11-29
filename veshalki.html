@@ -27,7 +27,6 @@
   .grid img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;
             transition:transform .3s;}
   .grid a:hover img{transform:scale(1.03);}
-  /* лайтбокс — увеличенное фото по клику */
   #lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);
             z-index:100;align-items:center;justify-content:center;cursor:zoom-out;}
   #lightbox.show{display:flex;}
@@ -43,12 +42,13 @@
          font-size:.9rem;color:var(--cast);}
   footer a{color:var(--silver);text-decoration:none;margin:0 10px;}
   footer a:hover{color:var(--white);}
+  .copy{font-size:.8rem;color:var(--cast);max-width:640px;margin:6px auto;}
 </style>
 </head>
 <body>
 <header class="wrap">
   <h1>Вешалки из стальных труб</h1>
-  <a class="back" href="/gallery.html">&#8592; В каталог работ</a>
+  <a class="back" href="/gallery.html">← В каталог работ</a>
 </header>
 
 <section class="wrap intro">
@@ -59,10 +59,10 @@
 
 <section class="wrap">
   <div class="grid">
-    <a href="/img/gallery/veshalka/veshalka-1.jpg"><img src="/img/gallery/veshalka/veshalka-1.jpg" alt="Вешалка из стальных труб" loading="lazy"></a>
-    <a href="/img/gallery/veshalka/veshalka-2.jpg"><img src="/img/gallery/veshalka/veshalka-2.jpg" alt="Вешалка в стиле лофт на фитингах" loading="lazy"></a>
-    <a href="/img/gallery/veshalka/veshalka-3.jpg"><img src="/img/gallery/veshalka/veshalka-3.jpg" alt="Вешалка для прихожей из труб" loading="lazy"></a>
-    <a href="/img/gallery/veshalka/veshalka-4.jpg"><img src="/img/gallery/veshalka/veshalka-4.jpg" alt="Настенная вешалка с крючками" loading="lazy"></a>
+    <a href="/img/gallery/veshalka/veshalka-1.jpg"><img src="/img/gallery/veshalka/veshalka-1.jpg" alt="Вешалка из стальных труб и чугунных фитингов, настенная" loading="lazy"></a>
+    <a href="/img/gallery/veshalka/veshalka-2.jpg"><img src="/img/gallery/veshalka/veshalka-2.jpg" alt="Настенная вешалка в стиле лофт на фитингах" loading="lazy"></a>
+    <a href="/img/gallery/veshalka/veshalka-3.jpg"><img src="/img/gallery/veshalka/veshalka-3.jpg" alt="Вешалка для прихожей из стальных труб с крючками" loading="lazy"></a>
+    <a href="/img/gallery/veshalka/veshalka-4.jpg"><img src="/img/gallery/veshalka/veshalka-4.jpg" alt="Настенная вешалка с металлическими крючками, ручная сборка" loading="lazy"></a>
   </div>
 </section>
 
@@ -77,20 +77,30 @@
 
 <footer class="wrap">
   <p>Tricky Pipe Loft · С 2019 года</p>
+  <p class="copy">ООО «ЮНИВЕРС», ОГРН 1187746756988, ИНН 7720440657</p>
+  <p class="copy">© 2019–2026 Tricky Pipe Loft. Все фотографии — наши собственные работы.
+  Копирование и использование в коммерческих целях без письменного разрешения запрещено.</p>
   <p>
     <a href="https://vk.ru/tricky_pipe" target="_blank" rel="noopener">ВКонтакте</a>
     <a href="https://www.ozon.ru/seller/tricky-pipe-loft/" target="_blank" rel="noopener">Ozon</a>
     <a href="https://www.wildberries.ru/seller/211227" target="_blank" rel="noopener">Wildberries</a>
   </p>
 </footer>
+
 <script>
-  // клик по фото открывает увеличенную версию поверх страницы
+        (function(w,d,u){
+                var s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/60000|0);
+                var h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h);
+        })(window,document,'https://cdn-ru.bitrix24.ru/b38494124/crm/site_button/loader_2_np1k3a.js');
+</script>
+<script>
   const lb = document.getElementById('lightbox');
   const lbImg = lb.querySelector('img');
   document.querySelectorAll('.grid a').forEach(a => {
     a.addEventListener('click', e => {
       e.preventDefault();
       lbImg.src = a.href;
+      lbImg.alt = a.querySelector('img') ? a.querySelector('img').alt : '';
       lb.classList.add('show');
     });
   });
@@ -98,12 +108,6 @@
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') lb.classList.remove('show');
   });
-</script>
-<script>
-        (function(w,d,u){
-                var s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/60000|0);
-                var h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h);
-        })(window,document,'https://cdn-ru.bitrix24.ru/b38494124/crm/site_button/loader_2_np1k3a.js');
 </script>
 </body>
 </html>
