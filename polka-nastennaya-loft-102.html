@@ -175,12 +175,15 @@
   </footer>
 
 <script>
-  // лайтбокс главного фото
+// лайтбокс главного фото
   const lb = document.getElementById('lightbox');
   const lbImg = lb.querySelector('img');
   const mainPhoto = document.getElementById('main-photo');
-     // карусель: слайды собираются из миниатюр
-  const mainPhoto = document.getElementById('main-photo');
+  mainPhoto.addEventListener('click', () => { lbImg.src = mainPhoto.src; lbImg.alt = mainPhoto.alt; lb.classList.add('show'); });
+  lb.addEventListener('click', () => lb.classList.remove('show'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('show'); });
+
+  // карусель: слайды собираются из миниатюр
   const thumbs = [...document.querySelectorAll('.thumbs img')];
   const slides = thumbs.map(t => ({ src: t.src, alt: t.alt }));
   let cur = 0;
@@ -195,7 +198,7 @@
   function show(i){
     cur = (i + slides.length) % slides.length;
     mainPhoto.src = slides[cur].src;
-    mainPhoto.alt = slides[cur].alt;   // alt меняется вместе с кадром
+    mainPhoto.alt = slides[cur].alt;
     dots.forEach((d, j) => d.classList.toggle('on', j === cur));
   }
   document.querySelector('.car-prev').addEventListener('click', () => show(cur - 1));
@@ -213,7 +216,6 @@
   });
   // клик по миниатюре — прыжок на нужный кадр
   thumbs.forEach((t, i) => t.addEventListener('click', () => show(i)));
-
 
   // кнопка «Оформить заказ или задать вопрос» открывает виджет Битрикс24
   function openWidget(){
