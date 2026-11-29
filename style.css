@@ -81,6 +81,8 @@ th{color:var(--white);font-weight:600;background:var(--dark);}
   justify-content:center;gap:12px;padding:10px 0 40px;}
 .similar a{display:block;border-radius:8px;overflow:hidden;border:1px solid var(--card);}
 .similar img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;}
+.price-ask{color:var(--silver);text-decoration:underline;cursor:pointer;}
+
 
 /* ---------- 8. Блок «Рекомендуем» ---------- */
 #rekomenduem-slot{min-height:0;}
