@@ -107,6 +107,8 @@ footer a:hover{color:var(--white);}
 .desc a{color:var(--silver);font-weight:600;text-decoration:none;}
 .desc a:hover{color:var(--white);}
 .desc h2,.desc h3{margin-left:12px;}
+.desc h2{text-align:center;margin-left:0;}
+
 
 /* ---------- 11. Карусель товара ---------- */
 .car-stage{position:relative;display:inline-block;max-width:100%;}
