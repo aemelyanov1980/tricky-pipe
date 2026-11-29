@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Полка настенная лофт от Tricky Pipe Loft, артикул 1026</title>
+<meta name="description" content="Полка настенная лофт из стальных труб и чугунных фитингов, артикул 1026. Изготовление под ваш проём, крепёж в комплекте. На заказ — Tricky Pipe Loft с 2019 года.">
+
+<link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+<link rel="shortcut icon" href="/img/favicon.ico" type="image/x-icon">
+<link rel="stylesheet" href="/style.css?v=1">
+</head>
+<body class="product">
+<header class="wrap">
+  <h1>Полка настенная лофт, артикул 1026</h1>
+  <a class="back" href="/polki.html">← Все полки</a>
+</header>
+
+<section class="wrap photo-main">
+  <img src="/img/gallery/polki/polka-1.jpg" id="main-photo" alt="Полка настенная лофт из стальных труб, артикул 1026 — общий вид">
+</section>
+
+<section class="wrap">
+  <div class="thumbs">
+    <img src="/img/gallery/polki/polka-1.jpg" alt="Полка 1026 — общий вид">
+    <!-- дополнительные ракурсы модели 1026 добавить сюда, когда отснимем -->
+  </div>
+</section>
+
+<section class="wrap desc">
+  <p class="table-note">Полка настенная в стиле лофт: стальные трубы и чугунные фитинги.
+  Собираем вручную, крепёж в комплекте.</p>
+
+  <table>
+    <tr><th>Параметр</th><th>Значение</th></tr>
+    <tr><td>Материал</td><td>сталь, чугунные фитинги</td></tr>
+    <tr><td>Длина</td><td>под ваш проём</td></tr>
+    <tr><td>Крепёж</td><td>в комплекте</td></tr>
+    <tr><td>Цена</td><td><a href="#" class="price-ask" onclick="openChat();return false;">уточните в чате</a></td></tr>
+  </table>
+
+  <p class="table-note">Размеры сделаем под ваш проём — напишите нужные размеры в комментарии к заказу или в чат.</p>
+</section>
+
+<div id="lightbox"><img src="" alt=""></div>
+
+<section class="wrap cta">
+  <button class="btn btn-main" onclick="openWidget()">Оформить заказ или задать вопрос</button>
+</section>
+
+<section class="wrap">
+  <h2 class="similar-title">Похожие полки</h2>
+  <div class="similar">
+    <!-- карточки соседних полок появятся здесь по мере рождения их страниц:
+    <a href="/polka-nastennaya-loft-1027.html"><img src="/img/gallery/polki/polka-2.jpg" alt="Полка настенная лофт, артикул 1027" loading="lazy"></a>
+    <a href="/polka-nastennaya-loft-1028.html"><img src="/img/gallery/polki/polka-3.jpg" alt="Угловая полка на трубах, артикул 1028" loading="lazy"></a>
+    <a href="/polka-nastennaya-loft-1029.html"><img src="/img/gallery/polki/polka-4.jpg" alt="Полка с кронштейнами из фитингов, артикул 1029" loading="lazy"></a>
+    -->
+  </div>
+</section>
+<section class="wrap">
+  <div id="rekomenduem-slot"></div>
+</section>
+
+<footer class="wrap">
+    <p>Tricky Pipe Loft · С 2019 года</p>
+    <p class="copy">ООО «ЮНИВЕРС», ОГРН 1187746756988, ИНН 7720440657</p>
+    <p class="copy">© 2019–2026 Tricky Pipe Loft. Все фотографии — наши собственные работы.
+    Копирование и использование в коммерческих целях без письменного разрешения запрещено.</p>
+    <p>
+      <a href="https://vk.ru/tricky_pipe" target="_blank" rel="noopener">ВКонтакте</a>
+      <a href="https://www.ozon.ru/seller/tricky-pipe-loft/" target="_blank" rel="noopener">Ozon</a>
+      <a href="https://www.wildberries.ru/seller/211227" target="_blank" rel="noopener">Wildberries</a>
+    </p>
+  </footer>
+
+<script>
+  // смена главного фото по клику на миниатюру
+  const mainPhoto = document.getElementById('main-photo');
+  document.querySelectorAll('.thumbs img').forEach(t => {
+    t.addEventListener('click', () => { mainPhoto.src = t.src; });
+  });
+  // лайтбокс главного фото
+  const lb = document.getElementById('lightbox');
+  const lbImg = lb.querySelector('img');
+  mainPhoto.addEventListener('click', () => { lbImg.src = mainPhoto.src; lbImg.alt = mainPhoto.alt; lb.classList.add('show'); });
+  lb.addEventListener('click', () => lb.classList.remove('show'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('show'); });
+
+  // кнопка «Оформить заказ или задать вопрос» открывает виджет Битрикс24
+  function openWidget(){
+    const btn = document.querySelector('.b24-widget-button-inner-block')
+             || document.querySelector('#b24-web-button-popup')
+             || document.querySelector('.b24-widget-button-wrapper');
+    if (btn) { btn.click(); }
+    else { alert('Чат загружается — нажмите на кнопку виджета в правом нижнем углу'); }
+  }
+  // клик по «уточните в чате» открывает окно виджета
+  function openChat(){ openWidget(); }
+</script>
+<script>
+  (function(w,d,u){
+    var s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/60000|0);
+    var h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h);
+  })(window,document,'https://cdn-ru.bitrix24.ru/b38494124/crm/site_button/loader_2_np1k3a.js');
+</script>
+<script src="/rekomenduem-loader.js"></script>
+</body>
+</html>
