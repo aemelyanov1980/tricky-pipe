@@ -32,6 +32,7 @@ h1{color:var(--white);font-size:1.8rem;letter-spacing:2px;}
 .btn-main:hover{background:var(--white);}
 .btn-ghost{border:1px solid var(--cast);color:var(--silver);}
 .btn-ghost:hover{border-color:var(--silver);color:var(--white);}
+.product .cta{max-width:680px;}
 button.btn{font-family:inherit;cursor:pointer;border:none;}
 
 /* ---------- 4. Лайтбокс (категории и товары) ---------- */
