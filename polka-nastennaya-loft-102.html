@@ -17,7 +17,12 @@
 </header>
 
 <section class="wrap photo-main">
-  <img src="/img/gallery/polki/102/102-1.jpg" id="main-photo" alt="Полка настенная лофт из стальных труб, артикул 102 — общий вид">
+  <div class="car-stage">
+    <img src="/img/gallery/polki/102/102-1.jpg" id="main-photo" alt="Полка настенная лофт из стальных труб, артикул 102 — общий вид">
+    <button class="car-btn car-prev" aria-label="Предыдущее фото">&larr;</button>
+    <button class="car-btn car-next" aria-label="Следующее фото">&rarr;</button>
+  </div>
+  <div class="car-dots" id="car-dots"></div>
 </section>
 
 <section class="wrap">
@@ -174,14 +179,41 @@
   const lb = document.getElementById('lightbox');
   const lbImg = lb.querySelector('img');
   const mainPhoto = document.getElementById('main-photo');
-    // клик по миниатюре меняет главное фото
-  document.querySelectorAll('.thumbs img').forEach(t => {
-    t.addEventListener('click', () => { mainPhoto.src = t.src; });
+     // карусель: слайды собираются из миниатюр
+  const mainPhoto = document.getElementById('main-photo');
+  const thumbs = [...document.querySelectorAll('.thumbs img')];
+  const slides = thumbs.map(t => ({ src: t.src, alt: t.alt }));
+  let cur = 0;
+  const dotsBox = document.getElementById('car-dots');
+  slides.forEach((s, i) => {
+    const d = document.createElement('button');
+    d.setAttribute('aria-label', 'Фото ' + (i + 1));
+    d.addEventListener('click', () => show(i));
+    dotsBox.appendChild(d);
   });
+  const dots = [...dotsBox.children];
+  function show(i){
+    cur = (i + slides.length) % slides.length;
+    mainPhoto.src = slides[cur].src;
+    mainPhoto.alt = slides[cur].alt;   // alt меняется вместе с кадром
+    dots.forEach((d, j) => d.classList.toggle('on', j === cur));
+  }
+  document.querySelector('.car-prev').addEventListener('click', () => show(cur - 1));
+  document.querySelector('.car-next').addEventListener('click', () => show(cur + 1));
+  // свайп влево/вправо на телефоне
+  const stage = document.querySelector('.car-stage');
+  let sx = 0, sy = 0;
+  stage.addEventListener('touchstart', e => {
+    sx = e.touches[0].clientX; sy = e.touches[0].clientY;
+  }, {passive:true});
+  stage.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - sx;
+    const dy = e.changedTouches[0].clientY - sy;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) show(cur + (dx < 0 ? 1 : -1));
+  });
+  // клик по миниатюре — прыжок на нужный кадр
+  thumbs.forEach((t, i) => t.addEventListener('click', () => show(i)));
 
-  mainPhoto.addEventListener('click', () => { lbImg.src = mainPhoto.src; lbImg.alt = mainPhoto.alt; lb.classList.add('show'); });
-  lb.addEventListener('click', () => lb.classList.remove('show'));
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('show'); });
 
   // кнопка «Оформить заказ или задать вопрос» открывает виджет Битрикс24
   function openWidget(){
