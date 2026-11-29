@@ -68,6 +68,7 @@ button.btn{font-family:inherit;cursor:pointer;border:none;}
 .thumbs img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;
   border-radius:6px;cursor:pointer;border:1px solid var(--card);}
 .thumbs img:hover{border-color:var(--silver);}
+.product .thumbs{max-width:680px;margin-left:auto;margin-right:auto;}
 .desc{max-width:680px;margin:0 auto;padding:10px 0 0;}
 .table-note{margin-left:12px;}
 table{width:100%;border-collapse:collapse;margin:16px 0;}
