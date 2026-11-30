@@ -79,7 +79,8 @@ th{color:var(--white);font-weight:600;background:var(--dark);}
 .similar-title{color:var(--white);text-align:center;margin-bottom:6px;}
 .similar{display:grid;grid-template-columns:repeat(auto-fit,160px);
   justify-content:center;gap:12px;padding:10px 0 40px;}
-.similar a{display:block;border-radius:8px;overflow:hidden;border:1px solid var(--card);}
+.similar a{display:block;border-radius:8px;overflow:hidden;border:1px solid var(--card);
+  text-decoration:none;color:inherit;}
 .similar img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;}
 .price-ask{color:var(--silver);text-decoration:underline;cursor:pointer;}
 
@@ -89,7 +90,8 @@ th{color:var(--white);font-weight:600;background:var(--dark);}
 #rekomenduem-slot:not(.loaded){display:none;}
 .rekomenduem{display:grid;grid-template-columns:repeat(auto-fit,160px);
   justify-content:center;gap:12px;padding:10px 0 40px;}
-.rekomenduem a{display:block;border-radius:8px;overflow:hidden;border:1px solid var(--card);}
+.rekomenduem a{display:block;border-radius:8px;overflow:hidden;border:1px solid var(--card);
+  text-decoration:none;color:inherit;}
 .rekomenduem img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;}
 .rekomenduem-title{color:var(--white);text-align:center;margin-bottom:6px;}
 
