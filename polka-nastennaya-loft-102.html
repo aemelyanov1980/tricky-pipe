@@ -244,13 +244,17 @@ _tmr.push({id: "3814634", type: "pageView", start: (new Date()).getTime()});
              || document.querySelector('.b24-widget-button-wrapper');
     if (btn) { btn.click(); }
     else { alert('Чат загружается — нажмите на кнопку виджета в правом нижнем углу'); }
-  }// VK пиксель: цель «клик по кнопке заказа»
-var orderBtn = document.querySelector('.btn-main');
-if (orderBtn) {
-  orderBtn.addEventListener('click', function () {
-    if (window._tmr) _tmr.push({ type: 'reachGoal', id: 3814634, goal: '102_click' });
-  });
-}
+  }
+
+  // цели «клик по кнопке заказа»: VK пиксель + Яндекс Метрика
+  var orderBtn = document.querySelector('.btn-main');
+  if (orderBtn) {
+    orderBtn.addEventListener('click', function () {
+      if (window._tmr) _tmr.push({ type: 'reachGoal', id: 3814634, goal: '102_click' });
+      if (window.ym) ym(114281446, 'reachGoal', 'order_click');
+    });
+  }
+
   // клик по «уточните в чате» открывает окно виджета
   function openChat(){ openWidget(); }
 </script>
