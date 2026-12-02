@@ -224,14 +224,20 @@ _tmr.push({id: "3814634", type: "pageView", start: (new Date()).getTime()});
   // клик по миниатюре — прыжок на нужный кадр
   thumbs.forEach((t, i) => t.addEventListener('click', () => show(i)));
 
-  // кнопка «Оформить заказ или задать вопрос» открывает виджет Битрикс24
+ // кнопка «Оформить заказ или задать вопрос» открывает виджет Битрикс24
   function openWidget(){
     const btn = document.querySelector('.b24-widget-button-inner-block')
              || document.querySelector('#b24-web-button-popup')
              || document.querySelector('.b24-widget-button-wrapper');
     if (btn) { btn.click(); }
     else { alert('Чат загружается — нажмите на кнопку виджета в правом нижнем углу'); }
-  }
+  }// VK пиксель: цель «клик по кнопке заказа»
+var orderBtn = document.querySelector('.btn-main');
+if (orderBtn) {
+  orderBtn.addEventListener('click', function () {
+    if (window._tmr) _tmr.push({ type: 'reachGoal', id: 3814634, goal: '102_cliсk' });
+  });
+}
   // клик по «уточните в чате» открывает окно виджета
   function openChat(){ openWidget(); }
 </script>
