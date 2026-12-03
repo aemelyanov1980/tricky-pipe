@@ -137,6 +137,8 @@ footer a:hover{color:var(--white);}
 .home .tagline{margin-top:12px;font-size:1.05rem;color:var(--cast);}
 .home .about{padding:20px 0 40px;text-align:justify;max-width:640px;margin:0 auto;}
 .home .about p{text-indent:32px;}                      /* красная строка абзаца (03.12) */
+.home .about {margin: 20px; /* отступ со всех сторон */
+    
 .home .btn{display:block;width:100%;max-width:520px;margin:14px auto;
   padding:18px 24px;border-radius:8px;text-align:center;text-decoration:none;
   font-size:1.1rem;font-weight:600;}
