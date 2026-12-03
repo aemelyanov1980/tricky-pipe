@@ -48,7 +48,7 @@
   </div>
 </section>
 
-<div id="lightbox"><div><img src="" alt=""><div class="lb-cap"></div></div></div>
+<div id="lightbox"><div><img src="" alt=""><div class="lightbox-cap"></div></div></div>
 
 <section class="wrap cta cta-dark">
   <h2>Хотите такой же светильник или есть идея?</h2>
@@ -63,7 +63,7 @@
   // клик по фото открывает увеличенную версию с подписью-артикулом
   const lb = document.getElementById('lightbox');
   const lbImg = lb.querySelector('img');
-  const lbCap = lb.querySelector('.lb-cap');
+  const lbCap = lb.querySelector('lightbox-cap');
    document.querySelectorAll('.grid a[href$=".jpg"]').forEach(a => {
     a.addEventListener('click', e => {
       e.preventDefault();
