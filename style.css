@@ -126,3 +126,31 @@ footer a:hover{color:var(--white);}
   padding:0;background:var(--cast);transition:background .2s;}
 .car-dots button.on{background:var(--silver);}
 
+/* ---------- 12. Главная (index.html), скоуп body.home ---------- */
+/* Все правила главной под скоупом .home: классы .grid/.btn/.cta/.h2
+   конфликтуют с общими — общий вид категорий не должен меняться */
+.home header{padding:60px 0 30px;}
+.home h1{font-size:2.2rem;}
+.home h1 span{color:var(--silver);}
+.home h2{color:var(--white);font-size:1.5rem;text-align:center;padding-top:40px;}
+.home .logo{width:140px;height:140px;border-radius:50%;margin:0 auto 20px;display:block;}
+.home .tagline{margin-top:12px;font-size:1.05rem;color:var(--cast);}
+.home .about{padding:20px 0 40px;text-align:center;max-width:640px;margin:0 auto;}
+.home .btn{display:block;width:100%;max-width:520px;margin:14px auto;
+  padding:18px 24px;border-radius:8px;text-align:center;text-decoration:none;
+  font-size:1.1rem;font-weight:600;}
+.home .btn small{display:block;font-weight:400;font-size:.85rem;margin-top:6px;opacity:.85;}
+.home .stats{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;padding:40px 0;}
+.home .stat{background:var(--dark);border:1px solid var(--card);border-radius:8px;
+  padding:20px 28px;text-align:center;min-width:160px;}
+.home .stat b{display:block;color:var(--white);font-size:1.5rem;}
+.home .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;padding:30px 0;}
+.home .card{background:var(--card);border-radius:8px;padding:24px;}
+.home .card h3{color:var(--white);font-size:1.1rem;margin-bottom:8px;}
+.home .cta{padding:40px 24px;text-align:center;margin:40px auto;}
+.home footer{border-top:1px solid var(--card);padding:30px 0 50px;text-align:center;
+  font-size:.9rem;color:var(--cast);}
+.home footer a{color:var(--silver);text-decoration:none;margin:0 10px;}
+.home footer a:hover{color:var(--white);}
+.home .copy{font-size:.8rem;max-width:560px;margin:10px auto 0;color:var(--cast);}
+@media(max-width:600px){.home h1{font-size:1.6rem;}}
