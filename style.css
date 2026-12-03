@@ -1,6 +1,6 @@
 /* ============================================================
    Tricky Pipe Loft — общий файл стилей (/style.css)
-   Подключение на страницах: <link rel="stylesheet" href="/style.css?v=1">
+   Подключение на страницах: <link rel="stylesheet" href="/style.css?v=2">
    Правки стилей вносим ТОЛЬКО сюда, не в отдельные страницы.
    После правки — тест в инкогнито (Ctrl+F5).
    ============================================================ */
@@ -136,6 +136,7 @@ footer a:hover{color:var(--white);}
 .home .logo{width:140px;height:140px;border-radius:50%;margin:0 auto 20px;display:block;}
 .home .tagline{margin-top:12px;font-size:1.05rem;color:var(--cast);}
 .home .about{padding:20px 0 40px;text-align:left;max-width:640px;margin:0 auto;}
+.home .about p{text-indent:32px;}                      /* красная строка абзаца (03.12) */
 .home .btn{display:block;width:100%;max-width:520px;margin:14px auto;
   padding:18px 24px;border-radius:8px;text-align:center;text-decoration:none;
   font-size:1.1rem;font-weight:600;}
@@ -148,6 +149,7 @@ footer a:hover{color:var(--white);}
 .home .card{background:var(--card);border-radius:8px;padding:24px;}
 .home .card h3{color:var(--white);font-size:1.1rem;margin-bottom:8px;}
 .home .cta{padding:40px 24px;text-align:center;margin:40px auto;}
+.home .cta p{margin:12px 0 24px;}                      /* бывш. инлайн в index.html (03.12) */
 .home footer{border-top:1px solid var(--card);padding:30px 0 50px;text-align:center;
   font-size:.9rem;color:var(--cast);}
 .home footer a{color:var(--silver);text-decoration:none;margin:0 10px;}
