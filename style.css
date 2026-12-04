@@ -1,6 +1,6 @@
 /* ============================================================
    Tricky Pipe Loft — общий файл стилей (/style.css)
-   Подключение на страницах: <link rel="stylesheet" href="/style.css?v=2">
+   Подключение на страницах: <link rel="stylesheet" href="/style.css?v=3">
    Правки стилей вносим ТОЛЬКО сюда, не в отдельные страницы.
    После правки — тест в инкогнито (Ctrl+F5).
    ============================================================ */
@@ -13,8 +13,7 @@
 *{margin:0;padding:0;box-sizing:border-box;}
 body{background:var(--black);color:var(--silver);font-family:'Segoe UI',Arial,sans-serif;line-height:1.6;}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px;}
-.wrap {padding: 0 20px; /* только боковые отступы */
-}
+
 /* ---------- 2. Шапка и вводка ---------- */
 header{padding:40px 0 10px;text-align:center;}
 h1{color:var(--white);font-size:1.8rem;letter-spacing:2px;}
@@ -33,7 +32,6 @@ h1{color:var(--white);font-size:1.8rem;letter-spacing:2px;}
 .btn-main:hover{background:var(--white);}
 .btn-ghost{border:1px solid var(--cast);color:var(--silver);}
 .btn-ghost:hover{border-color:var(--silver);color:var(--white);}
-.product .cta{max-width:680px;}
 button.btn{font-family:inherit;cursor:pointer;border:none;}
 
 /* ---------- 4. Лайтбокс (категории и товары) ---------- */
@@ -69,13 +67,23 @@ button.btn{font-family:inherit;cursor:pointer;border:none;}
 .thumbs img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;
   border-radius:6px;cursor:pointer;border:1px solid var(--card);}
 .thumbs img:hover{border-color:var(--silver);}
-.product .thumbs{max-width:680px;margin-left:auto;margin-right:auto;}
+
+/* Единая колонка статьи на товарных страницах (решение владельца 04.12):
+   текст, карусель, миниатюры, CTA и виджет отзывов — одна ширина,
+   перестраиваются синхронно при масштабировании */
+.product .desc,
+.product .photo-main,
+.product .thumbs,
+.product .cta,
+.product .sw-app{
+  max-width:680px;margin-left:auto;margin-right:auto;}
+
 .desc{max-width:680px;margin:0 auto;padding:10px 0 0;}
 .table-note{margin-left:12px;}
 table{width:100%;border-collapse:collapse;margin:16px 0;}
 th,td{border:1px solid var(--card);padding:10px 12px;text-align:center;}
 th{color:var(--white);font-weight:600;background:var(--dark);}
-.price-ask{color:var(--silver);text-decoration:underline;}
+.price-ask{color:var(--silver);text-decoration:underline;cursor:pointer;}
 .price-ask:hover{color:var(--white);}
 .similar-title{color:var(--white);text-align:center;margin-bottom:6px;}
 .similar{display:grid;grid-template-columns:repeat(auto-fit,160px);
@@ -83,8 +91,6 @@ th{color:var(--white);font-weight:600;background:var(--dark);}
 .similar a{display:block;border-radius:8px;overflow:hidden;border:1px solid var(--card);
   text-decoration:none;color:inherit;}
 .similar img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;}
-.price-ask{color:var(--silver);text-decoration:underline;cursor:pointer;}
-
 
 /* ---------- 8. Блок «Рекомендуем» ---------- */
 #rekomenduem-slot{min-height:0;}
@@ -111,7 +117,6 @@ footer a:hover{color:var(--white);}
 .note{color:var(--cast);font-size:.95rem;margin-left:12px;}
 .desc a{color:var(--silver);font-weight:600;text-decoration:none;}
 .desc a:hover{color:var(--white);}
-
 
 /* ---------- 11. Карусель товара ---------- */
 .car-stage{position:relative;display:inline-block;max-width:100%;}
