@@ -142,10 +142,10 @@ footer a:hover{color:var(--white);}
 .home h2{color:var(--white);font-size:1.5rem;text-align:center;padding-top:40px;}
 .home .logo{width:140px;height:140px;border-radius:50%;margin:0 auto 20px;display:block;}
 .home .tagline{margin-top:12px;font-size:1.05rem;color:var(--cast);}
-.home .about{padding:20px 20px 40px;text-align:justify;max-width:640px;margin:0 auto;}
+.home .about{padding:20px 20px 40px;text-align:justify;max-width:760px;margin:0 auto;}
 .home .about p{text-indent:32px;}                      /* красная строка абзаца (03.12) */
 
-.home .btn{display:block;width:100%;max-width:520px;margin:14px auto;
+.home .btn{display:block;width:100%;max-width:760px;margin:14px auto;
   padding:18px 24px;border-radius:8px;text-align:center;text-decoration:none;
   font-size:1.1rem;font-weight:600;}
 .home .btn small{display:block;font-weight:400;font-size:.85rem;margin-top:6px;opacity:.85;}
@@ -153,9 +153,12 @@ footer a:hover{color:var(--white);}
 .home .stat{background:var(--dark);border:1px solid var(--card);border-radius:8px;
   padding:20px 28px;text-align:center;min-width:160px;}
 .home .stat b{display:block;color:var(--white);font-size:1.5rem;}
-.home .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;padding:30px 0;}
-.home .card{background:var(--card);border-radius:8px;padding:24px;}
-.home .card h3{color:var(--white);font-size:1.1rem;margin-bottom:8px;}
+.home .grid{display:grid;grid-template-columns:repeat(auto-fill,330px);gap:16px;
+  justify-content:center;max-width:760px;margin:0 auto;padding:30px 0;}
+.home .card{background:var(--card);border-radius:8px;padding:24px;
+  display:flex;gap:18px;align-items:flex-start;}
+.home .card h3{color:var(--white);font-size:1rem;margin:0;flex:0 0 110px;}
+.home .card p{margin:0;font-size:.95rem;}
 .home .cta{padding:40px 24px;text-align:center;margin:40px auto;
   background:var(--dark);border-radius:12px;}
 .home .cta p{margin:12px 0 24px;}                      /* бывш. инлайн в index.html (03.12) */
