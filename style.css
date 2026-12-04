@@ -186,3 +186,10 @@ footer a:hover{color:var(--white);}
   margin-right:auto;
 }
 .sw-app iframe{max-width:100%;}
+
+/* ---------- 15. Верхняя навигация ---------- */
+.topnav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;
+  padding:14px 20px;border-bottom:1px solid var(--card);}
+.topnav a{color:var(--silver);text-decoration:none;font-size:.95rem;}
+.topnav a:hover{color:var(--white);}
+css
