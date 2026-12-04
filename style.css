@@ -170,3 +170,15 @@ footer a:hover{color:var(--white);}
   padding:16px 0;flex-wrap:wrap;}
 .dostavka-row .chip{background:var(--white);border-radius:8px;padding:12px 18px;}
 .dostavka-row img{height:40px;width:auto;display:block;}
+/* ---------- 14. Единая колонка контента (решение владельца 04.12) ---------- */
+/* 760px для всего контентного на всех страницах: текст, CTA, виджеты.
+   Сетки товаров категорий — витрина, остаются в 960. */
+.intro,
+.about,
+.cta,
+.sw-app{
+  max-width:760px;
+  margin-left:auto;
+  margin-right:auto;
+}
+.sw-app iframe{max-width:100%;}
