@@ -156,7 +156,8 @@ footer a:hover{color:var(--white);}
 .home .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;padding:30px 0;}
 .home .card{background:var(--card);border-radius:8px;padding:24px;}
 .home .card h3{color:var(--white);font-size:1.1rem;margin-bottom:8px;}
-.home .cta{padding:40px 24px;text-align:center;margin:40px auto;}
+.home .cta{padding:40px 24px;text-align:center;margin:40px auto;
+  background:var(--dark);border-radius:12px;}
 .home .cta p{margin:12px 0 24px;}                      /* бывш. инлайн в index.html (03.12) */
 .home footer{border-top:1px solid var(--card);padding:30px 0 50px;text-align:center;
   font-size:.9rem;color:var(--cast);}
