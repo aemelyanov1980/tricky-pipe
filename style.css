@@ -168,7 +168,7 @@ footer a:hover{color:var(--white);}
 /* ---------- 13. Инфостраницы ---------- */
 .dostavka-row{display:flex;gap:20px;justify-content:center;align-items:center;
   padding:16px 0;flex-wrap:wrap;}
-.dostavka-row .chip{background:var(--white);border-radius:8px;padding:12px 18px;}
+.dostavka-row .chip{background:var(--white);border-radius:8px;padding:20px 20px;}
 .dostavka-row img{height:40px;width:auto;display:block;}
 /* ---------- 14. Единая колонка контента (решение владельца 04.12) ---------- */
 /* 760px для всего контентного на всех страницах: текст, CTA, виджеты.
