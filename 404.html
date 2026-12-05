@@ -76,23 +76,7 @@ function openWidget(){
 function openChat(){ openWidget(); }
 </script>
    
- // кнопка «Оформить заказ или задать вопрос» открывает виджет Битрикс24
-  function openWidget(){
-    const btn = document.querySelector('.b24-widget-button-inner-block')
-             || document.querySelector('#b24-web-button-popup')
-             || document.querySelector('.b24-widget-button-wrapper');
-    if (btn) { btn.click(); }
-    else { alert('Чат загружается — нажмите на кнопку виджета в правом нижнем углу'); }
-  }
-  // клик по «уточните в чате» открывает окно виджета
-  function openChat(){ openWidget(); }
-</script>
-<script>
-  (function(w,d,u){
-    var s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/60000|0);
-    var h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h);
-  })(window,document,'https://cdn-ru.bitrix24.ru/b38494124/crm/site_button/loader_2_np1k3a.js');
-</script>
+
    
 
 </body>
