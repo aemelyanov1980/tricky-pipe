@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Страница не найдена — 404 | Tricky Pipe Loft</title>
+<meta name="description" content="Страница не найдена. Перейдите в каталог работ Tricky Pipe Loft — мебель и светильники из стальных труб.">
+<link rel="icon" href="/img/favicon.ico">
+<link rel="shortcut icon" href="/img/favicon.ico">
+<link rel="stylesheet" href="/style.css?v=4">
+
+<!-- Яндекс.Метрика: блок скопировать из эталона (карточка 101 или живая polki.html), счётчик 114281446 -->
+
+<!-- Пиксель VK (Top.Mail.Ru): блок скопировать из эталона, id 3814634 -->
+
+</head>
+<body>
+
+<div id="nav-slot"></div>
+<script src="/nav-loader.js"></script>
+
+<header>
+  <h1>404 — страница не найдена</h1>
+  <a class="back" href="/">← На главную</a>
+</header>
+
+<section class="wrap intro">
+  <p id="404-path" style="display:none"></p>
+  <p>Такой страницы на сайте нет — возможно, ссылка устарела после переезда,
+  или в адресе опечатка. Не страшно: всё нужное — в каталоге, а если искали
+  что-то конкретное — напишите в чат, подскажем.</p>
+</section>
+
+<section class="wrap cta cta-dark">
+  <p class="cta-lead">Искали мебель или светильник из стальных труб?
+  Посмотрите каталог работ или напишите нам — пришлём фото и рассчитаем заказ.</p>
+  <button class="btn btn-main" onclick="openWidget()">Заказать или задать вопрос в чате</button>
+  <a class="btn btn-ghost" href="/gallery.html">Смотреть каталог</a>
+</section>
+
+<div id="footer-slot"></div>
+<script src="/footer-loader.js"></script>
+
+<script>
+function openWidget(){
+  const btn = document.querySelector('.b24-widget-button-inner-block')
+  || document.querySelector('#b24-web-button-popup')
+  || document.querySelector('.b24-widget-button-wrapper');
+  if (btn) { btn.click(); }
+  else { alert('Чат загружается — нажмите на кнопку виджета в правом нижнем углу'); }
+}
+function openChat(){ openWidget(); }
+</script>
+
+<!-- Виджет Битрикс24: блок скопировать из эталона (раздел 5 правил), перед </body> -->
+
+</body>
+</html>
