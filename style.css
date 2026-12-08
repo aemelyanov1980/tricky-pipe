@@ -187,6 +187,11 @@ footer a:hover{color:var(--white);}
 }
 .sw-app iframe{max-width:100%;}
 
+/* Модификатор вводки категории (08.12, polki): блок на всю ширину
+   витрины .wrap + абзацный отступ первой строки. База .intro не тронута */
+.intro-full{max-width:960px;}
+.intro-full p{text-indent:1.5em;}
+
 /* ---------- 15. Верхняя навигация ---------- */
 .topnav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;
   padding:14px 20px;border-bottom:1px solid var(--card);}
