@@ -203,7 +203,8 @@ footer a:hover{color:var(--white);}
 .topnav a:hover{color:var(--white);}
 
 /* Логотип в навигации (08.12): слева на всех страницах с навигацией,
-   ведёт на главную. Размер 40×40 дублируется атрибутами в nav.html —
+   ведёт на главную. Размер 55×55 дублируется атрибутами в nav.html —
    страховка от старого кэша CSS без этих стилей */
 .topnav .nav-logo{margin-right:auto;display:flex;align-items:center;}
+.topnav .nav-logo img{width:55px;height:55px;border-radius:8px;display:block;}
 .topnav .nav-logo img{width:40px;height:40px;border-radius:8px;display:block;}
