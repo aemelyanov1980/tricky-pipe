@@ -199,4 +199,9 @@ footer a:hover{color:var(--white);}
   padding:14px 20px;border-bottom:1px solid var(--card);}
 .topnav a{color:var(--silver);text-decoration:none;font-size:.95rem;}
 .topnav a:hover{color:var(--white);}
-css
+
+/* Логотип в навигации (08.12): слева на всех страницах с навигацией,
+   ведёт на главную. Размер 40×40 дублируется атрибутами в nav.html —
+   страховка от старого кэша CSS без этих стилей */
+.topnav .nav-logo{margin-right:auto;display:flex;align-items:center;}
+.topnav .nav-logo img{width:40px;height:40px;border-radius:8px;display:block;}
