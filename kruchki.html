@@ -1,1 +1,129 @@
-new
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Крючки из стальных труб — фото работ | Tricky Pipe Loft</title>
+<meta name="description" content="Настенные крючки из стальных труб и чугунных фитингов в стиле лофт. Фото наших работ с артикулами и ценами. Изготовление на заказ — Tricky Pipe Loft с 2019 года.">
+
+<link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+<link rel="shortcut icon" href="/img/favicon.ico" type="image/x-icon">
+
+<link rel="stylesheet" href="/style.css?v=5">
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114281446', 'ym');
+
+    ym(114281446, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114281446" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<!-- Top.Mail.Ru counter -->
+<script type="text/javascript">
+var _tmr = window._tmr || (window._tmr = []);
+_tmr.push({id: "3814634", type: "pageView", start: (new Date()).getTime()});
+(function (d, w, id) {
+  if (d.getElementById(id)) return;
+  var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+  ts.src = "https://top-fwz1.mail.ru/js/code.js";
+  var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
+  if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
+})(document, window, "tmr-code");
+</script>
+<noscript><div><img src="https://top-fwz1.mail.ru/counter?id=3814634;js=na" style="position:absolute;left:-9999px;" alt="Top.Mail.Ru" /></div></noscript>
+<!-- /Top.Mail.Ru counter -->
+</head>
+<body>
+    <div id="nav-slot"></div>
+    <script src="/nav-loader.js"></script>
+<header class="wrap">
+  <h1>Крючки из стальных труб</h1>
+  <a class="back" href="/gallery.html">← В каталог работ</a>
+</header>
+
+<section class="wrap intro intro-full">
+  <p>Настенные крючки из стальных труб и чугунных фитингов в стиле лофт:
+  каждая конструкция изготавливается и собирается вручную нашими мастерами.
+  Металл держит нагрузку и вписывается в интерьер прихожей, ванной,
+  кухни или гаража — от одиночных крючков до целого ряда под одежду
+  и полотенца. Нажмите на фото, чтобы увеличить. Под каждым фото указаны
+  артикул и цена — назовите артикул в чате, и мы посчитаем и изготовим
+  крючок под вашу стену.</p>
+</section>
+
+<section class="wrap">
+  <div class="grid">
+    <!-- === СЕТКА ФОТО: ЗАПОЛНИТЬ ПО ДАННЫМ ВЛАДЕЛЬЦА ===
+         Формат строки (копировать по числу фото):
+    <a href="/img/gallery/kryuchki/kryuchki-1.jpg"><img src="/img/gallery/kryuchki/kryuchki-1.jpg" alt="Крючок из стальной трубы — описание варианта" loading="lazy"><span class="cap">Арт.XXXX - XXXXр.</span></a>
+    -->
+  </div>
+</section>
+
+<div id="lightbox"><div><img src="" alt=""><div class="lightbox-cap"></div></div></div>
+
+<section class="wrap cta cta-dark">
+  <h2>Хотите такой же или под свою стену?</h2>
+  <p class="cta-lead">Напишите — рассчитаем под ваши размеры и подскажем по крепежу.</p>
+
+  <button class="btn btn-main" onclick="openWidget()">Заказать или задать вопрос в чате</button>
+</section>
+
+<div id="footer-slot"></div>
+
+<script>
+  // клик по фото открывает увеличенную версию с подписью-артикулом
+  const lb = document.getElementById('lightbox');
+  const lbImg = lb.querySelector('img');
+  const lbCap = lb.querySelector('.lightbox-cap');
+   document.querySelectorAll('.grid a[href$=".jpg"]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      const img = a.querySelector('img');
+      lbImg.src = a.href;
+      lbImg.alt = img.alt;
+      const cap = a.querySelector('.cap');
+      lbCap.textContent = cap ? cap.textContent : '';
+      lb.classList.add('show');
+    });
+  });
+  lb.addEventListener('click', () => lb.classList.remove('show'));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') lb.classList.remove('show');
+  });
+
+  // кнопка «Заказать или задать вопрос в чате» (канон категорий, раздел 3) открывает виджет Битрикс24
+  function openWidget(){
+    const btn = document.querySelector('.b24-widget-button-inner-block')
+             || document.querySelector('#b24-web-button-popup')
+             || document.querySelector('.b24-widget-button-wrapper');
+    if (btn) { btn.click(); }
+    else { alert('Чат загружается — нажмите на кнопку виджета в правом нижнем углу'); }
+  }
+
+  // цель Метрики: клик по кнопке заказа
+  var orderBtn = document.querySelector('.btn-main');
+  if (orderBtn) {
+    orderBtn.addEventListener('click', function () {
+      if (window.ym) ym(114281446, 'reachGoal', 'order_click');
+    });
+  }
+</script>
+
+<script src="/footer-loader.js"></script>
+
+<!-- виджет Битрикс24: чат + CRM-форма -->
+<script>
+        (function(w,d,u){
+                var s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/60000|0);
+                var h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h);
+        })(window,document,'https://cdn-ru.bitrix24.ru/b38494124/crm/site_button/loader_2_np1k3a.js');
+</script>
+
+</body>
+</html>
