@@ -49,19 +49,21 @@ _tmr.push({id: "3814634", type: "pageView", start: (new Date()).getTime()});
 <section class="wrap intro intro-full">
   <p>Настенные крючки из стальных труб и чугунных фитингов в стиле лофт:
   каждая конструкция изготавливается и собирается вручную нашими мастерами.
-  Металл держит нагрузку и вписывается в интерьер прихожей, ванной,
-  кухни или гаража — от одиночных крючков до целого ряда под одежду
-  и полотенца. Нажмите на фото, чтобы увеличить. Под каждым фото указаны
-  артикул и цена — назовите артикул в чате, и мы посчитаем и изготовим
-  крючок под вашу стену.</p>
+  Металл держит нагрузку и вписывается в интерьер прихожей, кухни, гостиной
+  или гаража под одежду и полотенца. Раздел в процессе наполнения: часть
+  позиций на сайте уже с подробными карточками и фото, остальные добавляем
+  по мере готовности. Нажмите на фото, чтобы увеличить. Под каждым фото
+  указаны артикул и цена — назовите артикул в чате, и мы посчитаем
+  и изготовим крючок под вашу стену.</p>
 </section>
 
 <section class="wrap">
   <div class="grid">
-    <!-- === СЕТКА ФОТО: ЗАПОЛНИТЬ ПО ДАННЫМ ВЛАДЕЛЬЦА ===
-         Формат строки (копировать по числу фото):
-    <a href="/img/gallery/kryuchki/kryuchki-1.jpg"><img src="/img/gallery/kryuchki/kryuchki-1.jpg" alt="Крючок из стальной трубы — описание варианта" loading="lazy"><span class="cap">Арт.XXXX - XXXXр.</span></a>
-    -->
+    <a href="/img/gallery/kryuchki/kryuchki-1.jpg"><img src="/img/gallery/kryuchki/kryuchki-1.jpg" alt="Крючок из стальной трубы и чугунного фитинга — вариант 1" loading="lazy"><span class="cap">Арт.  - от  р.</span></a>
+    <a href="/img/gallery/kryuchki/kryuchki-2.jpg"><img src="/img/gallery/kryuchki/kryuchki-2.jpg" alt="Крючок из стальной трубы и чугунного фитинга — вариант 2" loading="lazy"><span class="cap">Арт.  - от  р.</span></a>
+    <a href="/img/gallery/kryuchki/kryuchki-3.jpg"><img src="/img/gallery/kryuchki/kryuchki-3.jpg" alt="Крючок из стальной трубы и чугунного фитинга — вариант 3" loading="lazy"><span class="cap">Арт.  - от  р.</span></a>
+    <a href="/img/gallery/kryuchki/kryuchki-4.jpg"><img src="/img/gallery/kryuchki/kryuchki-4.jpg" alt="Крючок из стальной трубы и чугунного фитинга — вариант 4" loading="lazy"><span class="cap">Арт.  - от  р.</span></a>
+    <a href="/img/gallery/kryuchki/kryuchki-5.jpg"><img src="/img/gallery/kryuchki/kryuchki-5.jpg" alt="Крючок из стальной трубы и чугунного фитинга — вариант 5" loading="lazy"><span class="cap">Арт.  - от  р.</span></a>
   </div>
 </section>
 
@@ -81,7 +83,7 @@ _tmr.push({id: "3814634", type: "pageView", start: (new Date()).getTime()});
   const lb = document.getElementById('lightbox');
   const lbImg = lb.querySelector('img');
   const lbCap = lb.querySelector('.lightbox-cap');
-   document.querySelectorAll('.grid a[href$=".jpg"]').forEach(a => {
+  document.querySelectorAll('.grid a[href$=".jpg"]').forEach(a => {
     a.addEventListener('click', e => {
       e.preventDefault();
       const img = a.querySelector('img');
