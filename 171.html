@@ -77,7 +77,7 @@ _tmr.push({id: "3814634", type: "pageView", start: (new Date()).getTime()});
     стального водопровода: чугунное основание и шляпка, стальная ножка —
     часть трубы. Все детали защищены от коррозии и обработаны для
     быта: чугун покрыт лаком, сталь окрашена чёрной молотковой краской.
-    Соединение прочное — крючок выдерживает большие нагрузки</p>
+    Соединение прочное — крючок выдерживает большие нагрузки.</p>
 
 
     <h2>Куда его вешают чаще всего</h2>
@@ -152,7 +152,7 @@ _tmr.push({id: "3814634", type: "pageView", start: (new Date()).getTime()});
 <div class="wrap sw-app"></div>
 
 <div id="footer-slot"></div>
-<div id="lightbox"><div><img src="" alt=""><div class="lightbox-cap"></div></div></div>
+<div id="lightbox"><div><img src="" alt=""></div></div>
 
 <script>
    // лайтбокс главного фото
@@ -197,23 +197,6 @@ _tmr.push({id: "3814634", type: "pageView", start: (new Date()).getTime()});
   // клик по миниатюре — прыжок на нужный кадр
   thumbs.forEach((t, i) => t.addEventListener('click', () => show(i)));
 
-  // кнопка «Оформить заказ или задать вопрос» открывает виджет Битрикс24
-  function openWidget(){
-    const btn = document.querySelector('.b24-widget-button-inner-block')
-             || document.querySelector('#b24-web-button-popup')
-             || document.querySelector('.b24-widget-button-wrapper');
-    if (btn) { btn.click(); }
-    else { alert('Чат загружается — нажмите на кнопку виджета в правом нижнем углу'); }
-  }
-
-  // цели «клик по кнопке заказа»: VK пиксель + Яндекс Метрика
-  var orderBtn = document.querySelector('.btn-main');
-  if (orderBtn) {
-    orderBtn.addEventListener('click', function () {
-      if (window._tmr) _tmr.push({ type: 'reachGoal', id: 3814634, goal: '171_click' });
-      if (window.ym) ym(114281446, 'reachGoal', 'order_click');
-    });
-  }
 
   // кнопка «Оформить заказ или задать вопрос» (канон товарных, раздел 4) открывает виджет Битрикс24
   function openWidget(){
