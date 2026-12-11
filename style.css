@@ -208,3 +208,10 @@ footer a:hover{color:var(--white);}
 .topnav .nav-logo{display:flex;align-items:center;}
 .topnav .nav-logo img{width:55px;height:55px;border-radius:8px;display:block;}
 
+/* ---------- 16. Страница «О компании» ---------- */
+/* Красная строка абзацев — как на главной (там 32px, решение 03.12).
+   Пишем без скоупа .home: на главной верх возьмёт .home .about p
+   (он специфичнее), здесь сработает это правило. text-indent наследуется
+   только на абзацы внутри .about — остальные страницы не задето */
+.about p{text-indent:32px;}
+.about p{text-indent:32px;text-align:justify;}
