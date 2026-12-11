@@ -221,3 +221,8 @@ footer a:hover{color:var(--white);}
    Применяется к контейнеру .about: на главной верх возьмёт
    .home .about p (он специфичнее), остальные страницы не задето */
 .about p{text-indent:32px;text-align:justify;}
+/* ---------- 16. Страница «О компании» ---------- */
+.about p{text-indent:32px;text-align:justify;}
+.about{padding:10px 0 40px;}
+.desc h1{text-align:center;}   /* заголовок «О компании» по центру */
+
