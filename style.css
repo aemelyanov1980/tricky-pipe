@@ -225,4 +225,10 @@ footer a:hover{color:var(--white);}
 .about p{text-indent:32px;text-align:justify;}
 .about{padding:10px 0 40px;}
 .desc h1{text-align:center;}   /* заголовок «О компании» по центру */
-
+/* Мобильные: выравнивание по ширине отключаем — на узком экране
+   justify даёт растянутые пробелы и прижатый к краям текст.
+   Идёт ПОСЛЕ базового правила — иначе перебьётся им же */
+@media(max-width:600px){
+  .about{padding:10px 0 30px;}
+  .about p{text-align:justify;}
+}
