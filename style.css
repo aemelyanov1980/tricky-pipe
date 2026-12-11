@@ -207,6 +207,14 @@ footer a:hover{color:var(--white);}
    свободное место и расталкивает лого и меню по краям (урок 08.12) */
 .topnav .nav-logo{display:flex;align-items:center;}
 .topnav .nav-logo img{width:55px;height:55px;border-radius:8px;display:block;}
+/* Мобильная версия навигации: логотип — отдельной строкой по центру,
+   ссылки ниже целыми блоками (не рвутся посреди текста) */
+@media(max-width:600px){
+  .topnav{gap:8px 16px;padding:12px 10px;}
+  .topnav .nav-logo{flex-basis:100%;justify-content:center;}
+  .topnav a{font-size:.85rem;white-space:nowrap;padding:2px 4px;}
+}
+
 
 /* ---------- 16. Страница «О компании» ---------- */
 /* Красная строка абзацев — как на главной (32px, решение 03.12).
