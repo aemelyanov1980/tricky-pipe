@@ -180,6 +180,8 @@ footer a:hover{color:var(--white);}
   padding:16px 0;flex-wrap:wrap;}
 .dostavka-row .chip{background:var(--white);border-radius:8px;padding:20px 20px;}
 .dostavka-row img{height:40px;width:auto;display:block;}
+.img-article{display:block;max-width:100%;margin:16px auto 0;border-radius:8px;}
+
 
 /* ---------- 14. Единая колонка контента (решение владельца 04.12) ---------- */
 /* 760px для всего контентного на всех страницах: текст, CTA, виджеты.
