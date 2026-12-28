@@ -241,6 +241,8 @@ footer a:hover{color:var(--white);}
 }
 
 /* ---------- 17. Видео (Rutube embed) ---------- */
-.video-wrap{aspect-ratio:16/9;width:100%;max-width:760px;margin:16px auto 0;}
-.video-wrap iframe{width:100%;height:100%;border:none;border-radius:8px;}
-
+.video-wrap{width:100%;max-width:760px;aspect-ratio:16/9;
+  margin:16px auto 0;}
+.video-wrap iframe{display:block;width:100%;height:100%;
+  margin:0 auto;border:none;border-radius:8px;
+  box-sizing:border-box;}
